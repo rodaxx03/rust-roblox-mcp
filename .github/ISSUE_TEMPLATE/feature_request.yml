@@ -1,0 +1,20 @@
+name: Feature request
+description: A tool, option or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do
+      description: The task, and what is slow, missing or awkward today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How it could work
+  - type: textarea
+    id: official
+    attributes:
+      label: Does the official Studio MCP already do it?
+      description: If yes, which tool, and what would be better here.

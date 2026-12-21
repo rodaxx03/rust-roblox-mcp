@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="640" viewBox="0 0 880 640">
+<rect width="880" height="640" rx="12" fill="#0d1117"/>
+<text x="40" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#f0f3f6" text-anchor="start">Studio only runs when it is needed</text>
+<text x="40" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#8b949e" text-anchor="start">Background Studio: always running vs suspended between calls.</text>
+<rect x="40" y="104" width="12" height="12" rx="2" fill="#96463a"/>
+<text x="58" y="115" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">always running</text>
+<rect x="198" y="104" width="12" height="12" rx="2" fill="#e05a3a"/>
+<text x="216" y="115" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">suspended between calls</text>
+<text x="40" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0f3f6" text-anchor="start">Idle Studio: CPU (% of one core)</text>
+<rect x="40" y="160" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="160" width="560.0" height="18" rx="4" fill="#96463a"/>
+<text x="612" y="174" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">56-134 %</text>
+<rect x="40" y="184" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="184" width="3.0" height="18" rx="4" fill="#e05a3a"/>
+<text x="612" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#f0f3f6" text-anchor="start">0 %</text>
+<text x="840" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#e05a3a" text-anchor="end">-100 %</text>
+<text x="40" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0f3f6" text-anchor="start">Idle Studio: RAM in use</text>
+<rect x="40" y="244" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="244" width="560.0" height="18" rx="4" fill="#96463a"/>
+<text x="612" y="258" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">2,182 MB</text>
+<rect x="40" y="268" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="268" width="9.2" height="18" rx="4" fill="#e05a3a"/>
+<text x="612" y="282" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#f0f3f6" text-anchor="start">36 MB</text>
+<text x="840" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#e05a3a" text-anchor="end">-98 %</text>
+<text x="40" y="318" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0f3f6" text-anchor="start">Agent load, one call / 3 s: CPU</text>
+<rect x="40" y="328" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="328" width="560.0" height="18" rx="4" fill="#96463a"/>
+<text x="612" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">60 %</text>
+<rect x="40" y="352" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="352" width="83.1" height="18" rx="4" fill="#e05a3a"/>
+<text x="612" y="366" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#f0f3f6" text-anchor="start">8.9 %</text>
+<text x="840" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#e05a3a" text-anchor="end">-85 %</text>
+<text x="40" y="402" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0f3f6" text-anchor="start">Agent load, one call / 3 s: RAM in use</text>
+<rect x="40" y="412" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="412" width="560.0" height="18" rx="4" fill="#96463a"/>
+<text x="612" y="426" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">2,066 MB</text>
+<rect x="40" y="436" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="436" width="138.0" height="18" rx="4" fill="#e05a3a"/>
+<text x="612" y="450" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#f0f3f6" text-anchor="start">509 MB</text>
+<text x="840" y="440" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#e05a3a" text-anchor="end">-75 %</text>
+<text x="40" y="486" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0f3f6" text-anchor="start">Agent load, one call / 3 s: latency (median)</text>
+<rect x="40" y="496" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="496" width="527.1" height="18" rx="4" fill="#96463a"/>
+<text x="612" y="510" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">32 ms</text>
+<rect x="40" y="520" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="520" width="560.0" height="18" rx="4" fill="#e05a3a"/>
+<text x="612" y="534" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#f0f3f6" text-anchor="start">34 ms</text>
+<text x="40" y="586" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#8b949e" text-anchor="start">Hidden background Studio, 5000-part place. Suspended 0.25 s after the last call, resumed in ms.</text>
+<text x="40" y="606" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#8b949e" text-anchor="start">No Studio setting is changed while it works. Details and scripts: docs/BENCHMARKS.md.</text>
+</svg>

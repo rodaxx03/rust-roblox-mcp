@@ -5,7 +5,9 @@ edition = "2021"
 license = "Apache-2.0"
 description = "Fast Roblox Studio MCP server in Rust: typed, batched, transactional tools over a local bridge, plus every tool of the official Studio MCP."
 readme = "README.md"
-keywords = ["roblox", "mcp", "studio", "luau"]
+repository = "https://github.com/rodaxx03/rust-roblox-mcp"
+homepage = "https://github.com/rodaxx03/rust-roblox-mcp"
+keywords = ["roblox", "mcp", "studio", "luau", "rbx"]
 categories = ["development-tools"]
 
 [features]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="150" viewBox="0 0 720 150">
+<g transform="translate(20,22)">
+<rect x="0" y="0" width="104" height="104" rx="18" fill="#e05a3a"/>
+<rect x="26" y="26" width="52" height="52" rx="6" fill="none" stroke="#0d1117" stroke-width="10"/>
+<rect x="44" y="44" width="16" height="16" rx="3" fill="#0d1117"/>
+</g>
+<text x="146" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="bold" fill="#f0f3f6" text-anchor="start">rust-roblox-mcp</text>
+<text x="148" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="normal" fill="#8b949e" text-anchor="start">Roblox Studio MCP, in Rust</text>
+</svg>
