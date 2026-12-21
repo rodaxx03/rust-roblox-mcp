@@ -1,0 +1,32 @@
+[package]
+name = "rust-roblox-mcp"
+version = "0.2.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Fast Roblox Studio MCP server in Rust: typed, batched, transactional tools over a local bridge, plus every tool of the official Studio MCP."
+readme = "README.md"
+keywords = ["roblox", "mcp", "studio", "luau"]
+categories = ["development-tools"]
+
+[features]
+default = ["headless"]
+# Edit .rbxl/.rbxlx files without Studio (rbx-dom; needs a C compiler for zstd).
+headless = ["dep:rbx_binary", "dep:rbx_dom_weak", "dep:rbx_reflection", "dep:rbx_reflection_database", "dep:rbx_types", "dep:rbx_xml", "dep:rmp-serde"]
+
+[dependencies]
+rbx_binary = { version = "3.1.0", optional = true }
+rbx_dom_weak = { version = "4.3.0", optional = true }
+rbx_reflection = { version = "7.0.1", optional = true }
+rbx_reflection_database = { version = "3.0.2", optional = true }
+rbx_types = { version = "3.2.0", optional = true }
+rbx_xml = { version = "3.1.0", optional = true }
+rmp-serde = { version = "1.3", optional = true }
+serde_json = { version = "1", features = ["preserve_order"] }
+tiny_http = "0.12"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
