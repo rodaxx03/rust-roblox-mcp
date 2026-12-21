@@ -1,0 +1,30 @@
+rust-roblox-mcp - MCP Roblox Studio yang cepat (Rust)
+=====================================================
+
+Isi ZIP
+  rust-roblox-mcp.exe        server MCP-nya
+  install.bat                pasang semuanya dengan satu klik
+  roblox-mcp-connector.json  connector untuk aplikasi AI (diisi otomatis oleh install.bat)
+
+Cara pasang
+  1. Extract seluruh ZIP ke satu folder.
+  2. Klik dua kali install.bat. Ini akan:
+     - menyalin exe ke %LOCALAPPDATA%\rust-roblox-mcp\bin
+     - memasang plugin bridge ke folder Plugins Roblox Studio
+     - mendaftarkan "roblox" ke Claude Code (kalau Claude Code terpasang;
+       lewati dengan: install.bat --no-register)
+     - menulis roblox-mcp-connector.json dengan path komputer ini
+     - (opsional, ditanya dulu) menambahkan connector ke Claude Desktop,
+       dengan cadangan config lama
+  3. Restart Roblox Studio sekali. Kalau Studio meminta izin ke localhost, izinkan.
+
+Aplikasi AI lain (Cursor, VS Code, Windsurf, dll.)
+  Salin isi roblox-mcp-connector.json ke konfigurasi MCP aplikasi itu.
+  Connector ini juga meneruskan semua tool MCP resmi Roblox, jadi bisa
+  menggantikan entri "roblox-studio" yang lama.
+
+Cek
+  %LOCALAPPDATA%\rust-roblox-mcp\bin\rust-roblox-mcp.exe doctor
+  %LOCALAPPDATA%\rust-roblox-mcp\bin\rust-roblox-mcp.exe selftest
+
+Butuh: Windows 10/11, Roblox Studio terpasang dan sudah login.

@@ -1,0 +1,42 @@
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: version matches the tag
+        run: |
+          v=$(grep -m1 '^version' Cargo.toml | cut -d'"' -f2)
+          test "v$v" = "$GITHUB_REF_NAME" || { echo "Cargo.toml is $v, tag is $GITHUB_REF_NAME"; exit 1; }
+      - run: cargo test --release --locked
+      - run: cargo build --release --locked
+      - name: package
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          name="rust-roblox-mcp-$version-windows"
+          mkdir -p assets stage
+          cp target/release/rust-roblox-mcp.exe packaging/windows/install.bat packaging/windows/roblox-mcp-connector.json packaging/windows/BACA-DULU.txt README.md LICENSE CHANGELOG.md stage/
+          (cd stage && 7z a "../assets/$name.zip" ./* >/dev/null)
+          cd assets && sha256sum -- * > SHA256SUMS
+      - name: notes from CHANGELOG.md
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          awk -v v="## $version" '$0==v{on=1;next} /^## /{on=0} on' CHANGELOG.md > notes.md
+          test -s notes.md || { echo "no '## $version' section in CHANGELOG.md"; exit 1; }
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: ${{ github.ref_name }}
+          body_path: notes.md
+          files: assets/*

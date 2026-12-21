@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="640" viewBox="0 0 880 640">
+<rect width="880" height="640" rx="12" fill="#0d1117"/>
+<text x="40" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#f0f3f6" text-anchor="start">Same Studio, same calls</text>
+<text x="40" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#8b949e" text-anchor="start">Milliseconds per call over MCP. Shorter is faster.</text>
+<rect x="40" y="104" width="12" height="12" rx="2" fill="#588aee"/>
+<text x="58" y="115" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">official Studio MCP</text>
+<rect x="238" y="104" width="12" height="12" rx="2" fill="#e05a3a"/>
+<text x="256" y="115" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">rust-roblox-mcp</text>
+<text x="40" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0f3f6" text-anchor="start">Run Luau (return 1)</text>
+<rect x="40" y="160" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="160" width="560.0" height="18" rx="4" fill="#588aee"/>
+<text x="612" y="174" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">71-83 ms</text>
+<rect x="40" y="184" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="184" width="130.9" height="18" rx="4" fill="#e05a3a"/>
+<text x="612" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#f0f3f6" text-anchor="start">18 ms</text>
+<text x="840" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#e05a3a" text-anchor="end">4.3x</text>
+<text x="40" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0f3f6" text-anchor="start">Read a part</text>
+<rect x="40" y="244" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="244" width="560.0" height="18" rx="4" fill="#588aee"/>
+<text x="612" y="258" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">48 ms</text>
+<rect x="40" y="268" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="268" width="210.0" height="18" rx="4" fill="#e05a3a"/>
+<text x="612" y="282" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#f0f3f6" text-anchor="start">18 ms</text>
+<text x="840" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#e05a3a" text-anchor="end">2.7x</text>
+<text x="40" y="318" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0f3f6" text-anchor="start">Hierarchy of Workspace</text>
+<rect x="40" y="328" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="328" width="560.0" height="18" rx="4" fill="#588aee"/>
+<text x="612" y="342" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">48-65 ms</text>
+<rect x="40" y="352" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="352" width="170.0" height="18" rx="4" fill="#e05a3a"/>
+<text x="612" y="366" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#f0f3f6" text-anchor="start">17 ms</text>
+<text x="840" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#e05a3a" text-anchor="end">3.3x</text>
+<text x="40" y="402" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0f3f6" text-anchor="start">Read a script</text>
+<rect x="40" y="412" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="412" width="560.0" height="18" rx="4" fill="#588aee"/>
+<text x="612" y="426" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">50 ms</text>
+<rect x="40" y="436" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="436" width="190.4" height="18" rx="4" fill="#e05a3a"/>
+<text x="612" y="450" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#f0f3f6" text-anchor="start">17 ms</text>
+<text x="840" y="440" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#e05a3a" text-anchor="end">2.9x</text>
+<text x="40" y="486" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f0f3f6" text-anchor="start">Create 100 parts</text>
+<rect x="40" y="496" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="496" width="560.0" height="18" rx="4" fill="#588aee"/>
+<text x="612" y="510" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#8b949e" text-anchor="start">82 ms</text>
+<rect x="40" y="520" width="560" height="18" rx="4" fill="#161b22"/>
+<rect x="40" y="520" width="211.7" height="18" rx="4" fill="#e05a3a"/>
+<text x="612" y="534" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#f0f3f6" text-anchor="start">31 ms</text>
+<text x="840" y="524" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#e05a3a" text-anchor="end">2.6x</text>
+<text x="40" y="586" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#8b949e" text-anchor="start">Same Studio, same place, same MCP client. Official tools called through this server's proxy.</text>
+<text x="40" y="606" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#8b949e" text-anchor="start">Ryzen 5 5500U, Windows 11, Roblox Studio 0.751. Details: docs/BENCHMARKS.md.</text>
+</svg>

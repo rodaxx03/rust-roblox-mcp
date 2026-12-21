@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "roblox": {
+      "command": "C:\\Users\\YOUR_NAME\\AppData\\Local\\rust-roblox-mcp\\bin\\rust-roblox-mcp.exe",
+      "args": []
+    }
+  }
+}
