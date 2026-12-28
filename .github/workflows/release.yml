@@ -35,7 +35,7 @@ jobs:
           version="${GITHUB_REF_NAME#v}"
           awk -v v="## $version" '$0==v{on=1;next} /^## /{on=0} on' CHANGELOG.md > notes.md
           test -s notes.md || { echo "no '## $version' section in CHANGELOG.md"; exit 1; }
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           name: ${{ github.ref_name }}
           body_path: notes.md
